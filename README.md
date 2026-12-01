@@ -10,6 +10,11 @@ Os cálculos abrangem:
 - prédios rústicos;
 - prédios urbanos não habitacionais, designadamente comerciais, escritórios e terrenos para construção.
 
+**Versão 1.532 — 01/12/2026**
+
+Nesta versão foi corrigido o Imposto do Selo do IMT Jovem acima de 660 982 €: a partir deste valor não há isenção e o
+imposto incide sobre o valor total (antes, a calculadora continuava a descontar a dedução da isenção).
+
 **Versão 1.531 — 30/08/2026**
 
 Nesta versão:

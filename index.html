@@ -1,6 +1,6 @@
 <!- ****************************** -!>
 <!- CALCULADORA FISCAL IMOBILIÁRIA -!>
-<!- Versão 1.531                   -!>
+<!- Versão 1.532                   -!>
 <!- 30 de Agosto de 2026           -!>
 <!- ****************************** -!>
 <!DOCTYPE html>
@@ -115,7 +115,7 @@
 
     <div class="footer-credits">
         <div>© 2026 Lawstreet - Ilídio G. de Oliveira. Todos os direitos reservados.</div>
-        <div style="font-size: 0.5rem;">Versão 1.531 (Actualizada em 30/08/2026)</div>
+        <div style="font-size: 0.5rem;">Versão 1.532 (Actualizada em 01/12/2026)</div>
     </div>
 </div>
 
@@ -154,7 +154,8 @@
         
         imt = ((vT * esc.taxa) - esc.abater) * (q / 100);
         
-        if (j && tipo === 'h_permanente') {
+        // IS Jovem: isenção até 330 539 €, só sobre o excedente até 660 982 €; acima deste valor não há isenção
+        if (j && tipo === 'h_permanente' && vT <= TABELAS_IMT.is_jovem_limite) {
             is = ((vT * TABELAS_IMT.is_taxa) - TABELAS_IMT.is_jovem_deducao) * (q / 100);
         } else {
             is = (vT * (q / 100)) * TABELAS_IMT.is_taxa;

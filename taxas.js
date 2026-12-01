@@ -6,7 +6,8 @@
 
 const TABELAS_IMT = {
     is_taxa: 0.008, // Taxa padrão 0,8%
-    is_jovem_deducao: 2644.312, // Dedução máxima IS Jovem 2026
+    is_jovem_deducao: 2644.312, // Dedução máxima IS Jovem 2026 (= 330 539 × 0,8 %)
+    is_jovem_limite: 660982, // Acima deste valor não há isenção do IS Jovem (CIS art. 7.º-A; limite do 2.º escalão da tabela b)
 
     continente: {
         h_permanente: [

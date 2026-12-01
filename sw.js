@@ -1,4 +1,4 @@
-const CACHE_NAME = 'calc-fiscal-v2';
+const CACHE_NAME = 'calc-fiscal-v3'; // mudar a cada versão para os telemóveis receberem os ficheiros novos
 const ASSETS = [
   './',
   './index.html',
